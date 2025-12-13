@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team Project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css" integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/vite.promo.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="all">
+        <header id="header__jakor" class="header">
+          <div class="container">
+            <nav class="header__navigation">
+              <a href="#hero" class="header__logo-link">
+                <!-- <img  class="header__logo" src="../image/header-coding.png" alt=""> -->
+                <div class="header__logo" aria-hidden="true"></div>
+              </a>
+      
+              <ul class="header__list">
+                <li class="header__item header__interactive" tabindex="0">
+                  <div class="header__interactive-label">
+                    <p class="header__text">Інтерактив</p>
+                    <img src="./image/header-arrow.webp" alt="" class="header__arrow" />
+                  </div>
+      
+                  <div class="header__dropdown" role="menu" aria-hidden="true">
+                    <button class="header__dropdown-item" id="nunn1">Числовий</button>
+                    <button class="header__dropdown-item" id="nuj2">Ігровий</button>
+                    <button class="header__dropdown-item" id="nul3">Ознайомчий</button>
+                  </div>
+                </li>
+      
+                <li class="header__item"><a href="#photo" class="header__text">Наша команда</a></li>
+                <li class="header__item"><a href="#footer__id" class="header__text">Контакти</a></li>
+              </ul>
+      
+              <label class="header__theme">
+                <input class="header__theme-changer" type="checkbox" aria-label="Toggle theme">
+                <span class="header__theme-slider">
+                  <img class="header__theme-icon header__theme-icon-sun" src="./image/sun-icon.webp" alt="Light">
+                  <img class="header__theme-icon header__theme-icon-moon" src="./image/moon-icon.webp" alt="Dark">
+                </span>
+              </label>
+      
+              <p class="header__greetings">Вітаємо, User!</p>
+      
+              <!-- <button class="header__burger" type="button" data-mobile-open> -->
+                <div class="header__menu"></div>
+              </button>
+            </nav>
+          </div>
+        </header>
+        </div>
+
+        <section class="hero"  id="hero">
+            <div class="container">
+            <div class="hero__fullbox">
+              <h1 class="hero__title-Popular">Популярні інтерактивні ігри</h1>
+              <div class="hero__line-year"></div>
+                <p class="hero__title-year">Перевір в який рік ти народився</p>
+                <div class="hero__box-year">
+                  <div class="hero__input-box-year">
+                    <input type="text" class="hero__input-year" id="heroInput" placeholder="Введіть рік народження"/>
+        
+                    <button id="checkButton" class="hero__search-year" type="button" aria-label="button confirm">
+                        <img width="15px" height:="15px" src="./image/search.webp" alt="search">
+                    </button>
+                  
+                    <p id="result" class="hero__check-year">Ви народилися у високосний рік!</p>
+                  </div>
+        
+                </div>
+            </div>
+            </div>
+            </section>
+
+            <section class="comp"  id="comp">
+                <div class="subline">
+          <div class="linee"></div>
+        </div>
+          <div class="container">
+          <div class="comp__fullbox">
+              <p class="comp__title">Вгадай число, яке загадав комп’ютер</p>
+              <div class="comp__box-year">
+                <form class="comp__input-box">
+                  <input type="text" class="comp__input-num" id="heroInput" placeholder="Введіть число"/>
+      
+                  <button id="checkButton" class="comp__search-num" type="submit" aria-label="button confirm">
+                      <img width="15px" src="./image/search.webp" alt="search">
+                  </button>
+                
+                  <p id="result" class="comp__check-num">Вітаю, ви вгадали число! (number) </p>
+                </form>
+      
+              </div>
+          </div>
+          </div>
+          </section>
+
+          <section class="game">
+            <div class="subline">
+        <div class="linee"></div>
+      </div>
+      <div class="container game__container">
+        <ul class="game__second-list">
+          <li class="game__item">Рахунок:</li>
+          <li id="user-score" class="game__item">Ви - 0</li>
+          <li id="computer-score" class="game__item">Комп'ютер - 0</li>
+        </ul>
+        <h2 class="game__title">Камінь - ножиці - папір</h2>
+        <div class="game__div">
+          <ul class="game__list">
+            <li>
+            <button class="game__button">
+              <img class="game__img" src="data:image/webp;base64,UklGRrwEAABXRUJQVlA4WAoAAAAQAAAAJwAAJwAAQUxQSAYCAAABkENr2yFJ7/f/NfbU2rZtI5xobVvjaG3bdmTbtm3bu+0vqKq//2UcEROA/3GiIIQ2geOs7E0yNAn47+bOpZi9BdcmLQL+wPrjx44PhwFbmfYGOglez+xx48ePvcVlpA3qf9dBcN0EAYDsyLBv+E0DwXUDjuLSOWHT5KsGfL4FRcElhCUvRxlBNWAoZbhhlUs4pwwm+SipAD+GSwAwhnN1qZCt3xU/8xpSEQU4hADA6MoVAQIVn/KS+fXsMpSFD5ECxKFvg3JAALLvV4h+X/jrzcHZQQAkeI9QQCHfBXZTfC5EM83l7vx9KATBKsHbhEI0A6FyBfMKBucIQa0HfCS/DQD/BuFE4wkAoYArYDIAEgnb2RrwelzveJl0cBaJXP8DbAlp32Ny5i9comzlGhxvR5QAsiCaxx20A/CjIuw/NqSU5OTk5O5fmHcPSE5OTl7gOTnISUA6fK6PK1evXj0b2Ihcu5nPX7t6LeZTWSfVz/VhDWMAhIMnARBXNE2SlNVUjfTXtmSL5DymaZqdPgJAG2Z+in2sfhUARrBzRQJAAEAEdSIKD4WigG6B5q+Zf1aUDpqJ4lewK1OiD3eQgITURHjJl4sQAVSOowF4G2jClxOCCFa6MA0QkJoKMRSXbMEvbPyeFDav+xVRnGRms82anytmy5Ytl9BkNPVxsHU0QSBoqev/E1ZQOCCQAgAA8A0AnQEqKAAoAD6RQpxKpaOioaOLALASCWkAE5V6GTxzuBbFPz3dd86HeDR4+cR/gfbN7NfmP/je4D/G/6H/sP7X+Nffa/V32Fv10WF+sUExmj+FwaU51Ny04v/ofvMTD8GPa2TjtqKR7bDeg7Gcx9UBIuWAxkwAAP7/Gld+p4fzrxL+lt+DR9tr+cLbee3aeOsoFXc/kWF69RW0pZBPrIxsKZ22Eb+ULCOtkjFdH0ets3UjI7wkx5n4gpt/tu8bucvhWv+qdrW6R5B4jrCyNGVVPEsNxpPZxyqbPa60Mz4awkIeFPrcJo4IdnXxUQtmIGsu1jkTm25LGMO8iuxP3FYg+aj2e2YLW9z3eJZ/cgPvhk/E8pTK5x5/0uuuyQp761ZYv4blO4Cr68HEza0/CMJyG+KO9jUKDX2ppTJreU05D59dWyUptz4kGQcyY7Ef/f99aZEcd0GXY+9Nb7tkf6xcOJCLUDsQbivtfWO52obb4MTBR2VvDgLHrus9ervbIJG3Xbd69DUrjyxvx25NHxxc1vORbZtF8mU6kv3Wi7Q3L6saCUU2c7uWf6yK1tmpduiK+jAddCPKp4Y5Pe2rG7MneJCId0vJFKZw8DbswJxNGB7n87wH/Y+AnBqqrwWjhuDIeTxtFU2zY7DPGngES6OsNc4PEN12mPgasfjJj10RlE6oEnxzzCmLuf6dx2I32UoqJ5/d22QisrgC0uff/RDWgzFEyKNBo9LZGnejfqtgdCvip36B/X1HAv44bWghTmDim49H4+rILUJ/n8bv//rCZANzpGcFiRn48o/3xFk5xSm0wftWCySfXyZ/Dib5XJkBt+V5D59zcCQ/t7PX/4h+9fibn7/2AfS3Bw/uAAA=" alt="stone">
+            </button>
+            </li>
+            <li>
+            <button class="game__button">
+              <img class="game__img" src="data:image/webp;base64,UklGRgIGAABXRUJQVlA4WAoAAAAQAAAAJwAAJwAAQUxQSMkCAAABoC3Jtmnbqt7HOLZt27b5hGvbtm3btm3bx7Ztc7WHNde8c/1BREwAab/5z0i/fhGZ2rVr93a2ND52z4LHLAty/W/ekIp9J7U9RJYlBGpqhby/QGWyqC78kVUpbPOVhqplUUmAaluSdRKg8lmgcoTX5xXw5Q8aFUSmWw43SqpqgjUT+KmrLAu7bJ3hX/3leT7rdYMdx2YCqmuUV3nAagq8q8g2vLTQsH++dPA/P3F85T2WDSVUzayaSkJZBayFyNo//9ex+a+5ffOT43Netawop6pYHYEqQVORfejpYKvvf++/AOFIzw7rA9Y0p3pYaGMUc+lrjm2cEvHff6CYVkdgXQQlVLIo2OqHHNt+nn36uxepucCG51BNimwbr4ml2bt0bihae7HuzMNzjS07S+B+nUFg+3mZmTX5cb+kAxp7iLI/SRt35g6tfqis/58YV+uNtmVL1WqE7f9bf1diRI96zQ6brG8IqWIjfYmT6CeqgpNsPl8lY4pQTufFUOnR6X9cTIQDg43IkCdfP4Jgj8msELo3+p2afOmd81UNdm81XDu/fm+djo3hk62F7LZdhCdV1cAm3+Qjd+1tZ7dOdrA+ujBw4AxLQl1jd5UMAKrKrjPvXGf1BBAbqFYYcojkPjnQmQ7Ye5Njb4Ea+OqHHAj3bjZyLZPe+MIGikTV93U3mT+z1JuLRLW2H59OmnsGb7yf8Nz80FZAUE3beJ0D9tnzXDA3acXhPPWDg6HWYcEzBv7BjNBN5H/1EpNWJNjH73st1TFj/oxYX+SXUUXb+LWZB7XltR8SaCjilfr6sX3bCNPeszz75eeAVh59u16MqEeSTV1FrPfqVxMtjhLJ5dSkFHctntor2C8rLAl2bcINs14aH5LCRarmQOAfUcj4XD+Naj12jiZECsab9HbzCo0e1gqclF718SVblt4bAym91je7tff7NmbkAwBWUDggEgMAABARAJ0BKigAKAA+kT6YSaWjIiEnLJCwEglpABPRP1zwZ8J/hN8B2gfxvgAXYP5v9i94x5mX+t9AP7lxhf9A/4H9o9y79K/3f23eyz8f/sv/G/vXwA/yL+e/6f84f8L33P1V9iD9VTYMYKp+OIBhKm8tPTv7idYBCCU5VQCHyMPN8NeQVLtUhUlLC4NQteFFpgAA/v7Na+l46UGtxxRr6ejK7ds8MyYCl/h8yaeJDhBCIzb0Ym+X/11lqhjiE1pAg0GaJH/KSAZNlXAUfeVxH0FFgc1Z/zPjIy7noJPhVDwEpsoq3U4M8u+nrh4u+38KhwqozAsBr8z5ME04PRlzOoQmSgxW/rwpW5VLJxSXZ6UhK+OAUbHsdpqpPo7YTUJVnKWQeI9urZjEanMaj09txj1HI678U1UXxHbIQ2trhhQktc4dIiV3eCTV/Xk18b9q5JV2hUVeDcm7RIY41yOJ9xn54MX+SUDCrj4dnb8nT+DTBlWet/Xa7t7jS3HjKDkIPuNrz75PgOSe6syOFCYeaL3UBRRqyWVhG/J5gaLmk6QT8Lmx2b/uy34mEiMDORkaJY3wSy98AIWBkP2UbTvdSup3eBnAZhTxXsLdODKwrLYCU2U6KZmUDBXP1TDRJXZrjQ/PAIRwbG0XH1s20wlx19NrmGq8Lvaw8mRMiWUMR0GPN8oqUvuXu4gRvGxfWGEE0iWAJ9uBqRtXdMFLFDiUsAQi8xVLBx64u1jwVlxVwYb9qMrhYw5pGeF+8Mne+rDwctNYomPP/G9bVMDYypbFD9gtv8eizSmZ7+Sxgvzgy/xSoDwowaf/HHQ6zyeCpFPFtoW1LrRaRDCVdGJqTyxR8txLeOMbrYtiXmpU4GJ0AbuZoAZDopwXvGsuyEou75KH8biUj39VWa9+GlhDNHslrEa/4uOy/zjx45Ofx571meqJddVccIDaMdkG5AZ7ztTSpBE23OVl081HuU1/u2x/elflkw/PgDVxTF8j//YYBvKR0AB9a7TKZmQ2GN9E3xtd26vpNvYO1yAQYwwgdxIFWgAAAA==" alt="scissors">
+            </button>
+            </li>
+            <li>
+            <button class="game__button">
+              <img class="game__img" src="data:image/webp;base64,UklGRuoDAABXRUJQVlA4WAoAAAAQAAAAJwAAJwAAQUxQSMoBAAABkHPbtrG94vf9bFsVYts2KquybdsobdtOqg9lbNv5bD2nuHpOImICYNnG+fvs2pbRrVL8wTznaYNB66+/LHCIqPjt3e0jmsV5K4TNyQvQ+ia1Gbsr81MZEdXkPLkeZPNgmQ6e0Aam9ZhS0c7mVw/AN3nA5qx/lKiTKckopP5wel1M5ORkb+v6c7CFnwfgFd1p6c3vlUTln6/MaR0hIN/baeRHqFVERAWP9o5IC4T5yvtGKYT6FVHeAOAZGmzZIS8gWA6R2hUhmKDs7JDbBwGMewNQgKJDLlw+vxvAnttAVaqqwK0bUtZW4OfQ/+HzMODuLkW3QpayJsCKhwrPQYKDYoBu+QoBt1VeQCwp/DYJhmAC4EVeUpciMNSqBgCKkToUcPT6K+V35Zv/WHq4nO/0OWn3Hb4Hi6WhP/l+95PSKvmq6kiBxEehEiiEy4uEoqwhF86qPo1h0148zuWbLhQzXnPteAhlq2KuGwdV4cSzDS8mqwT5ctyhEqebCjUpLgkhBM7vbTYJ2n8DXdpMRFR1DIZZ24D2bmy65yV+5sB0c0Z0112uZKEwB8JkAFH+K1fO/MuBgKmnH9A6LzDYeo3zDwLWDRxy8S0E9FZQOCD6AQAAcAsAnQEqKAAoAD6JNpVHpSMiITVVXVCgEQlpABPfVcEyv4gMUA/sH+7+0D4UvmLzp/KH6s/Ad+p/Ur9Bj9gA0MK/dtmxSmyPKaQWz+UYfx1/WdELOY4GEA9iSSLDn+DBlQpMcAD+3pbz9zHsUzwxK/bVo/0asuMK5NzF6QnGmRo8KtWPVxLiaT9FcbOeHgPpg1z/P9WwkIDrCk7kVvTVmGT1OViMVRkRJcnqZXdCTin37V6guB/qk3cPHL5eJYFzQxb80esYcz1CL+bpDxtFBFegt/ul9p9o9kcKbayBHDpBPcghLUTTMv/uqCEl97GX+11pFv60JjheEv/Bnm1WuOOHTjDb7yFbWL2H9QpHz+2TNiCWGEqu2YP+JOFi7r/Qi+68y30sfVRs4zFIaaTUWWlwJkqe+y9tAFwYXwM5zdAQ0/NgjRYFXtHB+fhr/In7tRy2diMvxdqi2nsqaclfWftiVHGobNuX6a93IzP5aT33ILljKNPBTIfRm3o1dyDrU4txbgs7gQia1uhqrkG1KzYXp+o5JxkZF9+KVdG9Sb/sxsbCrWVpCC94c2xHMIyHLm3i2V/a567t+2f3Z1hvtY8T/U6sVhZyfJLcn3bKoShT7c93ck37IIF/mJAovR9GSuMg5ybkaezOFFzZ1XeeiFF4uVVNJ+ywAAA=" alt="paper">
+            </button>
+            </li>
+          </ul>
+          <p id="resultText" class="game__text" style="color: red;">Комп'ютер виграв раунд!</p>
+          <div class="game__box">
+          <button id="computerVarient" class="game__choice">Комп'ютер вибрав: scissors</button>
+          </div>
+        </div>
+      </div>
+      <div class="subline">
+        <div class="line"></div>
+      </div>
+    </section>
+
+    <section class="calculate">
+        <div class="container">
+          <h2 class="calculate__title">Калькулятор</h2>
+          <div class="calculate__flex">
+            <input type="number" class="calculate__firstnumber" placeholder="Введіть число">
+            <ul class="calculate__list">
+              <li class="calculate__item">
+                <button type="button" class="calculate__button" data-math="plus">+</button>
+              </li>
+              <li class="calculate__item">
+                <button type="button" class="calculate__button" data-math="multiple">*</button>
+              </li>
+              <li class="calculate__item">
+                <button type="button" class="calculate__button" data-math="minus">-</button>
+              </li>
+              <li class="calculate__item">
+                <button type="button" class="calculate__button" data-math="divide">/</button>
+              </li>
+            </ul>
+            <input type="number" class="calculate__secondnumber" placeholder="Введіть число">
+            <button type="button" class="calculate__calculation">=</button>
+            <input class="calculate__result" placeholder="Результат" disabled>
+          </div>
+          <p class="calculate__attention">*Спершу запишіть числа, тоді оберіть дію, а тоді натисніть знак дорівнює</p>
+        </div>
+      </section>
+
+      <section class="time" style="color: black;">
+        <div class="subline">
+    <div class="linee"></div>
+  </div>
+  <div class="container time__container" style="color: black; padding-top: 36px">
+    <h2 class="time__title">Калькулятор часу</h2>
+    <div class="time__div" >
+<form class="time__form" action="">
+  <div class="time__input-wrapper">
+    <input id="time-input" class="time__input" type="search" placeholder="Введіть число">
+    <button id="time-button" class="time__button" type="button">
+   <img width="15px" src="./image/search.webp" alt="search">
+    </button>
+  </div>
+</form>
+
+      <svg xmlns="http://www.w3.org/2000/svg" width="100" height="2" viewBox="0 0 100 2" fill="none" >
+      <path d="M0 1H100" stroke="black" stroke-dasharray="2 2"></path>
+    </svg>
+    <p id="time-text" class="time__text" >0 дн. 0 год. 0 хв. 0 сек.</p>
+    </div>
+  </div>
+        <div class="subline">
+    <div class="linee"></div>
+  </div>
+</section>
+
+<section class="dino" id="dino">
+    <div class="container">
+      <h3 class="dino__title">Google динозавр</h3>
+      <button class="dino__btn" data-modal-open>Інструкція</button>
+      <p class="dino__points">Points: <span id="points">0</span></p> 
+      <div class="dino__game">
+        <div class="dino__dino"></div>
+        <div class="dino__cactus"></div>
+      </div>
+      <p class="dino__text"></p>
+      <button class="dino__start">Старт</button>
+    </div>
+  </section>
+
+  <section class="football">
+    <h2 class="football__title">Футбол</h2>
+  
+    <div class="football__name-box">
+      <input type="text" id="user-name-input" class="football__input" placeholder="Введіть ім'я" maxlength="20" />
+    </div>
+  
+    <div id="football-field" class="football__field">
+      <!-- Стартовий backdrop -->
+      <div data-football="backdrop" class="football__backdrop">
+        <button data-football="play" class="football__play">Play now</button>
+      </div>
+  
+      <!-- Кінець гри -->
+      <div data-football="end" class="football__backdrop is-hidden">
+        <p class="football__play">Ти забив <span id="football-output"></span> голів</p>
+        <button data-football="restart" class="football__play">Restart</button>
+      </div>
+  
+      <p id="football-count" class="football__count">0</p>
+      <p id="football-time" class="football__time">0:30</p>
+  
+      <img id="football-ball" class="football__ball" width="50" height="50" src="./imgs/footbalimg.png" alt="М'ячик" />
+      <img id="football-gates" class="football__img" width="70" height="70" src="./imgs/football-gates@1x.webp" alt="Ворота" />
+    </div>
+  
+    <!-- Модалка таблиці -->
+    <div data-football="table" class="backdrop is-hidden">
+      <div class="football__modal">
+        <button id="table-close-btn" class="football__close">
+          <svg class="football__dagger" width="15" height="15">
+            <line x1="0" y1="0" x2="15" y2="15" stroke="red" stroke-width="2" />
+            <line x1="15" y1="0" x2="0" y2="15" stroke="red" stroke-width="2" />
+          </svg>
+        </button>
+        <h2 class="football__subtitle">Таблиця результатів</h2>
+        <button id="clear-table-btn" class="football__btn football__clear-btn">Очистити таблицю</button>
+        <div id="football-table-list" class="football__table">
+          <p class="football__text">Ще не має результатів</p>
+        </div>
+      </div>
+    </div>
+  
+    <p class="football__info">Почніть гру та забийте якнайбільше голів</p>
+  </section>
+
+  <section class="numbers" id="number">
+    <div class="container">
+      <div class="numbers__border"></div>
+      <h2 class="numbers__logo">Введіть 3 числа</h2>
+      <ul class="numbers__list">
+        <li class="numbers__item">
+          <input type="text" class="numbers__input" id="imp1" placeholder="Введіть число" />
+        </li>
+        <li class="numbers__item">
+          <input type="text" class="numbers__input" id="imp2"  placeholder="Введіть число" />
+        </li>
+        <li class="numbers__item">
+          <input type="text" class="numbers__input" id="imp3" placeholder="Введіть число" />
+        </li>
+      </ul>
+      <div class="numbers__fix">
+        <p class="numbers__text">Найбільше число, яке ви ввели -  </p>
+        <p class="numbers__num" id="result223">  </p>
+      </div>
+      <div class="numbers__border"></div>
+    </div>
+  </section>
+
+
+  <section class="scientist">
+    <div class="container">
+      <h2 class="scientist__title">Обери вченого/их</h2>
+      <ul class="scientist__list"></ul>
+      <ul class="scientist__listofbuttons">
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="xix-century">
+            Які вчені народилися в XIX столітті
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="sum">
+            Знайти суму років скільки прожили всі вченні
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="albert">
+            Знайти рік народження Albert Einshtein
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="alphabet">
+            Відсортувати вчених за алфавітом
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="c-leter">
+            Знайти вчених, прізвища яких починаються на літеру “С”
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="eldest">
+            Відсортувати вчених за кількістю прожитих років
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="delete">
+            Видалити з масива вчених що народилися в XV або XVI або XVII столітті
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="a-leter">
+            Видалити всіх вчених, ім’я яких починається на “А”
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="latest">
+            Знайти вченого, який народився найпізніше
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="eldest-youngest">
+            Знайти вченого, який прожив найдовше і вченого, який прожив найменше
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="coincidence">
+            Знайти вчених, в яких співпадають перші літери імені і прізвища
+          </button>
+        </li>
+        <li class="scientist__itembtn">
+          <button type="button" class="scientist__button" data-action="work">
+            Дізнатися чи всі вченні працювали в XIX столітті
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  
+<section id="11" class="fruit">
+    <h2 class="fruit__title">Падаючі фрукти</h2>
+    <div id="fruit-block" class="fruit__block">
+        <p id="fruit-score" class="fruit__score">0</p>
+        <button type="button" data-fruit="pause" class="fruit__pause">Pause</button>
+        <button type="button" data-fruit="restart" class="fruit__pauses">Заново</button>
+        <div data-fruit="backdrop" class="fruit__backdrop">
+            <button type="button" data-fruit="play" class="fruit__play">Play now</button>
+        </div>
+        <div data-fruit="over" class="fruit__backdrop is-hidden">
+            <p class="fruit__play">Game over</p>
+        </div>
+        <div data-fruit="win" class="fruit__backdrop is-hidden">
+            <p class="fruit__play">You win</p>
+        </div>
+        <svg id="red-apple" class="fruit__apple" width="40" height="44">
+            <use href="./svg/icons.svg#red-apple"></use>
+        </svg>
+        <svg id="gold-apple" class="fruit__apple" width="40" height="44">
+            <use href="./svg/icons.svg#gold-apple"></use>
+        </svg>
+        <svg id="green-apple" class="fruit__apple" width="40" height="44">
+            <use href="./svg/icons.svg#green-apple"></use>
+        </svg>
+            <img id="basket" class="fruit__basket" width="30" height="30" src="./image/fruit-basket.webp" alt="Меч" />
+    </div>
+    <p class="fruit__info">Почніть гру та натискайте ліву та праву стрілки для руху корзини</p>
+    <div class="fruit__line"></div>
+</section>
+
+<footer class="footer" id="footer__id">
+    <div class="container">
+        <div class="footer__wraps">
+        <div class="footer__box">
+            <div class="footer__img"></div> 
+            <!-- <img src="./image/coding.png" alt="" class="footer__img"> -->
+            <ul>
+                <li><a href="" class="footer__link">Тел: +38 (123) 456 78 90</a></li>
+                <li><a href="" class="footer__link">E-Mail: codingmagic@gmail.com</a></li>
+                <li><a href="" class="footer__link">Facebook: CodingMagic</a></li>
+                <li><a href="" class="footer__link">Twitter: CodingMagic</a></li>
+                <li><a href="" class="footer__link">Instagram: CodingMagic</a></li>
+
+            </ul>
+        </div>
+        <div>
+            <form class="footer__form">
+            <input type="email" placeholder="Ваша ел. адреса..." class="footer__input" required>
+            <button type="submit" class="footer__butt">Підписатись</button>
+            <p class="footer__text">*Підписавшись, Ви зможете ортимувати інформаццію про новинки на сайті</p>
+            </form>
+        </div>
+    </div>
+    </div>
+</footer>
+
+    <div class="backdrops is-hidden">
+        <div class="modal">
+            <button class="backdrops__button"><img src="./image/close.png" class="backdrops__img" alt="close"></button>
+            <p class="backdrops__text">Дякую за підписку!</p>
+                <img src="./image/sword.webp" class="backdrops__icons" alt="sword">
+    <img src="./image/puzzle.webp" class="backdrops__icons" alt="puzzle">
+        <img src="./image/game.webp" class="backdrops__icons" alt="game">
+    <img src="./image/console.webp" class="backdrops__icons" alt="code">
+
+        </div>
+    </div>
+
+    <script type="module" src="./js/age.js"></script>
+    <script type="module" src="./js/calculate.js"></script>
+    <script type="module" src="./js/dino-modal.js"></script>
+    <script type="module" src="./js/dino.js"></script>
+    <script type="module" src="./js/football.js"></script>
+    <script type="module" src="./js/footer.js"></script>
+    <script type="module" src="./js/fruit.js"></script>
+    <script type="module" src="./js/game.js"></script>
+    <script type="module" src="./js/header.js"></script>
+    <script type="module" src="./js/numbers.js"></script>
+</body>
+</html>
